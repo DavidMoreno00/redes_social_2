@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <div class="navbar-left">
+    <h1>MiRedSocial</h1>
+  </div>
+
+  <div class="navbar-right">
+    <span class="username">{{ username }}</span>
+    <img 
+      [src]="profileImage" 
+      alt="Foto de perfil" 
+      class="profile-pic" 
+      [routerLink]="['/perfil']"
+      style="cursor: pointer;" 
+    />
+  </div>
+</nav>

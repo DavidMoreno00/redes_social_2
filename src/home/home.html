@@ -1,0 +1,36 @@
+<nav class="navbar">
+  <div class="navbar-left">
+    <h1>MiRedSocial</h1>
+  </div>
+
+  <div class="navbar-right">
+    <span class="username">{{ username }}</span>
+    <img [src]="profileImage" alt="Foto de perfil" class="profile-pic" />
+  </div>
+</nav>
+
+<h2>Bienvenido al Dashboard, {{ username }}</h2>
+
+<div class="public">
+  <div class="publicacion" *ngFor="let pub of publicaciones">
+    <div class="publicacion-header">
+      <img src="https://via.placeholder.com/50" alt="Foto de perfil" class="profile-pic" />
+
+      <div class="publicacion-info">
+        <h3>{{ pub.autor }}</h3>
+        <p>{{ pub.fecha }}</p>
+      </div>
+    </div>
+
+    <div class="publicacion-body">
+      <!-- Input de comentario -->
+      <input type="text" [(ngModel)]="pub.nuevoComentario" placeholder="Escribe un comentario" />
+      <button (click)="publicarComentario(pub)">Publicar</button>
+
+      <!-- Lista de comentarios -->
+      <div class="comentarios">
+        <p *ngFor="let comentario of pub.comentarios">💬 {{ comentario }}</p>
+      </div>
+    </div>
+  </div>
+</div>

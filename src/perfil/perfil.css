@@ -1,0 +1,63 @@
+.perfil-container {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.perfil {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.perfil__img img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #1877f2;
+  background-color: #e0e7ff;
+}
+
+.perfil__info {
+  flex-grow: 1;
+}
+
+.perfil__info__nombre {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #333;
+}
+
+.perfil__info__email {
+  margin: 0;
+  font-size: 14px;
+  color: #666;
+  user-select: text;
+}
+
+.perfil__botones {
+  margin-top: 20px;
+  text-align: right;
+}
+
+.perfil__botones__editar {
+  background-color: #1877f2;
+  border: none;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.25s ease;
+}
+
+.perfil__botones__editar:hover {
+  background-color: #155cc1;
+}
